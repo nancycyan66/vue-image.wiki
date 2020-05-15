@@ -1,0 +1,1 @@
+# 创建vue项目时报错：npm ERR! Unexpected end of JSON input while parsing near '...se,"publish_time":138'但项目当中出现了相关的文件
